@@ -141,13 +141,13 @@
     margin-right: 1rem;
     box-shadow: 0 5px 10px rgb(45 34 60 / 12%);
   }
-}
 
-footer {
-  display: flex;
-  justify-content: space-between;
+  footer {
+    display: flex;
+    justify-content: space-between;
 
-  >address {
-    text-align: left;
+    >address {
+      text-align: left;
+    }
   }
 }
